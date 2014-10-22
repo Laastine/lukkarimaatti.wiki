@@ -25,11 +25,3 @@ e.g. hostname:port/lukkarimaatti/rest/code/CT50A6000
 hostname:port/lukkarimaatti/rest/department/<department><br>
 e.g. hostname:port/lukkarimaatti/rest/department/tite<br>
 (ente/ymte/kete/kote/sate/tite/tuta/kati/mafy/kike/kv)<br>
-
-<b>Exam search</b><br>
-hostname:port/lukkarimaatti/lukkarimaatti/rest/examname/<courseName><br>
-e.g. hostname:port/lukkarimaatti/rest/examname/mate
-
-<b>Exam like-search</b><br>
-hostname:port/lukkarimaatti/lukkarimaatti/rest/examnames/<courseName><br>
-e.g. hostname:port/lukkarimaatti/rest/examnames/mikroteoria
